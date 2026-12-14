@@ -1,0 +1,9 @@
+campaign_id,campaign_name,platform,channel,start_date,end_date,planned_budget_inr
+101,Google Search - Brand,Google Ads,Paid Search,2025-01-01,2025-03-31,180000
+102,Google Search - Generic,Google Ads,Paid Search,2025-01-01,2025-03-31,240000
+103,Meta - Prospecting,Meta Ads,Paid Social,2025-01-01,2025-03-31,210000
+104,Meta - Retargeting,Meta Ads,Paid Social,2025-01-01,2025-03-31,120000
+105,Email - Welcome Series,Email,Email,2025-01-01,2025-03-31,45000
+106,Email - Seasonal Offer,Email,Email,2025-01-01,2025-03-31,60000
+107,SEO - Content,Organic Search,Organic,2025-01-01,2025-03-31,75000
+108,Influencer - Spring Launch,Influencer,Influencer,2025-02-01,2025-03-31,150000

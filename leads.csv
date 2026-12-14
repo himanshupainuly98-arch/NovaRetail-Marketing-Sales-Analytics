@@ -1,0 +1,1201 @@
+lead_id,customer_id,campaign_id,lead_date,lead_status,conversion_date,lead_type
+L00001,C0305,106,2025-01-27,Converted,2025-02-11,Newsletter
+L00002,C0492,103,2025-02-05,Contacted,,Callback request
+L00003,C0405,106,2025-01-19,Contacted,,Newsletter
+L00004,C0081,103,2025-02-26,Converted,2025-03-13,Landing page
+L00005,C0207,107,2025-02-04,Lost,,Newsletter
+L00006,C0141,101,2025-03-17,Contacted,,Website form
+L00007,C0544,102,2025-01-30,New,,Callback request
+L00008,C0339,105,2025-01-13,Converted,2025-01-17,Website form
+L00009,C0564,108,2025-01-21,Contacted,,Callback request
+L00010,C0489,105,2025-02-06,Contacted,,Website form
+L00011,C0092,105,2025-01-30,Qualified,,Website form
+L00012,C0180,103,2025-01-23,Lost,,Website form
+L00013,C0407,106,2025-01-24,Lost,,Newsletter
+L00014,C0039,101,2025-03-14,Qualified,,Newsletter
+L00015,C0292,103,2025-03-24,Qualified,,Callback request
+L00016,C0138,107,2025-03-01,Contacted,,Website form
+L00017,C0339,102,2025-02-28,Converted,2025-03-05,Website form
+L00018,C0346,106,2025-03-14,Converted,2025-03-20,Landing page
+L00019,C0416,107,2025-03-07,Contacted,,Callback request
+L00020,C0098,102,2025-01-18,Qualified,,Landing page
+L00021,C0007,102,2025-01-31,Qualified,,Newsletter
+L00022,C0338,103,2025-03-15,New,,Newsletter
+L00023,C0242,101,2025-01-16,Qualified,,Landing page
+L00024,C0416,105,2025-02-09,Converted,2025-02-18,Newsletter
+L00025,C0227,102,2025-01-18,Qualified,,Callback request
+L00026,C0383,103,2025-03-12,Lost,,Landing page
+L00027,C0254,105,2025-03-18,Lost,,Website form
+L00028,C0539,103,2025-02-16,New,,Website form
+L00029,C0064,107,2025-03-06,Contacted,,Landing page
+L00030,C0169,103,2025-03-08,Qualified,,Landing page
+L00031,C0598,104,2025-03-07,Qualified,,Website form
+L00032,C0465,102,2025-02-23,Qualified,,Website form
+L00033,C0573,103,2025-02-09,Converted,2025-02-21,Newsletter
+L00034,C0004,106,2025-03-16,New,,Callback request
+L00035,C0353,105,2025-03-11,Lost,,Website form
+L00036,C0484,101,2025-02-22,New,,Landing page
+L00037,C0431,103,2025-02-18,Qualified,,Callback request
+L00038,C0385,101,2025-03-26,Lost,,Landing page
+L00039,C0357,101,2025-03-10,Contacted,,Landing page
+L00040,C0229,107,2025-01-03,Lost,,Callback request
+L00041,C0558,103,2025-02-18,Converted,2025-02-25,Callback request
+L00042,C0355,102,2025-01-25,Lost,,Website form
+L00043,C0033,106,2025-02-23,Qualified,,Website form
+L00044,C0247,102,2025-01-13,Qualified,,Callback request
+L00045,C0050,102,2025-01-06,Contacted,,Landing page
+L00046,C0553,102,2025-01-08,New,,Newsletter
+L00047,C0240,106,2025-03-15,Contacted,,Newsletter
+L00048,C0243,103,2025-01-19,Lost,,Landing page
+L00049,C0424,103,2025-01-08,Qualified,,Landing page
+L00050,C0438,104,2025-01-07,Lost,,Callback request
+L00051,C0538,103,2025-02-23,Contacted,,Newsletter
+L00052,C0386,102,2025-03-10,Qualified,,Landing page
+L00053,C0308,107,2025-01-19,Converted,2025-01-20,Callback request
+L00054,C0427,104,2025-01-18,Contacted,,Newsletter
+L00055,C0209,103,2025-01-11,Lost,,Newsletter
+L00056,C0095,104,2025-01-25,New,,Callback request
+L00057,C0041,107,2025-01-25,Converted,2025-02-12,Landing page
+L00058,C0491,102,2025-02-12,Contacted,,Website form
+L00059,C0217,108,2025-01-16,Converted,2025-01-31,Landing page
+L00060,C0210,103,2025-01-31,Qualified,,Newsletter
+L00061,C0390,103,2025-03-25,Contacted,,Newsletter
+L00062,C0369,104,2025-03-05,Qualified,,Callback request
+L00063,C0328,107,2025-02-17,Contacted,,Website form
+L00064,C0577,107,2025-01-19,New,,Callback request
+L00065,C0303,102,2025-02-12,Contacted,,Landing page
+L00066,C0512,104,2025-03-29,Contacted,,Callback request
+L00067,C0503,103,2025-02-15,New,,Callback request
+L00068,C0189,107,2025-03-11,Lost,,Website form
+L00069,C0537,101,2025-01-10,Lost,,Website form
+L00070,C0007,103,2025-03-22,Contacted,,Landing page
+L00071,C0010,102,2025-02-28,Contacted,,Callback request
+L00072,C0500,101,2025-03-10,Qualified,,Website form
+L00073,C0018,104,2025-02-05,Qualified,,Newsletter
+L00074,C0018,104,2025-03-31,Converted,2025-04-05,Website form
+L00075,C0099,104,2025-01-31,New,,Newsletter
+L00076,C0363,102,2025-02-20,New,,Callback request
+L00077,C0471,104,2025-03-31,Contacted,,Website form
+L00078,C0033,101,2025-02-18,Contacted,,Callback request
+L00079,C0058,105,2025-03-31,New,,Callback request
+L00080,C0445,105,2025-02-12,Qualified,,Website form
+L00081,C0541,107,2025-01-30,Contacted,,Callback request
+L00082,C0278,101,2025-01-10,Converted,2025-01-18,Website form
+L00083,C0184,108,2025-02-10,New,,Landing page
+L00084,C0148,106,2025-02-20,Lost,,Newsletter
+L00085,C0167,104,2025-03-14,Converted,2025-03-26,Newsletter
+L00086,C0394,106,2025-01-18,Converted,2025-01-20,Newsletter
+L00087,C0055,101,2025-01-30,Converted,2025-02-09,Callback request
+L00088,C0335,101,2025-02-04,Converted,2025-02-18,Callback request
+L00089,C0234,103,2025-02-18,Qualified,,Callback request
+L00090,C0088,106,2025-02-07,Converted,2025-02-09,Website form
+L00091,C0275,102,2025-03-23,New,,Callback request
+L00092,C0325,103,2025-01-12,New,,Newsletter
+L00093,C0456,103,2025-02-04,New,,Website form
+L00094,C0192,103,2025-03-13,Qualified,,Callback request
+L00095,C0106,101,2025-02-15,Qualified,,Newsletter
+L00096,C0395,101,2025-02-22,Contacted,,Website form
+L00097,C0573,107,2025-02-01,Qualified,,Landing page
+L00098,C0390,102,2025-02-04,Contacted,,Callback request
+L00099,C0150,101,2025-02-25,Contacted,,Newsletter
+L00100,C0496,106,2025-02-16,Contacted,,Landing page
+L00101,C0508,104,2025-01-26,Qualified,,Landing page
+L00102,C0312,101,2025-02-20,Contacted,,Callback request
+L00103,C0338,103,2025-02-25,Converted,2025-03-01,Newsletter
+L00104,C0329,105,2025-03-30,Contacted,,Newsletter
+L00105,C0182,108,2025-02-10,Contacted,,Callback request
+L00106,C0590,106,2025-02-11,Contacted,,Callback request
+L00107,C0374,101,2025-03-14,New,,Landing page
+L00108,C0564,101,2025-03-01,Lost,,Landing page
+L00109,C0449,106,2025-03-30,New,,Callback request
+L00110,C0512,102,2025-02-08,Contacted,,Landing page
+L00111,C0434,106,2025-01-10,Qualified,,Callback request
+L00112,C0597,103,2025-03-06,Lost,,Callback request
+L00113,C0557,101,2025-02-16,Converted,2025-03-05,Website form
+L00114,C0112,106,2025-03-26,Converted,2025-03-31,Website form
+L00115,C0577,108,2025-03-28,Converted,2025-04-07,Callback request
+L00116,C0109,101,2025-02-03,Contacted,,Landing page
+L00117,C0457,103,2025-03-01,Converted,2025-03-19,Landing page
+L00118,C0354,108,2025-03-03,New,,Callback request
+L00119,C0088,101,2025-01-19,Contacted,,Newsletter
+L00120,C0467,106,2025-03-08,Qualified,,Callback request
+L00121,C0100,103,2025-03-31,Qualified,,Website form
+L00122,C0308,101,2025-01-15,New,,Newsletter
+L00123,C0112,105,2025-01-22,Lost,,Landing page
+L00124,C0529,102,2025-01-21,Contacted,,Callback request
+L00125,C0474,102,2025-02-21,Qualified,,Landing page
+L00126,C0443,103,2025-03-20,Lost,,Callback request
+L00127,C0440,103,2025-01-28,Contacted,,Website form
+L00128,C0592,101,2025-03-10,New,,Newsletter
+L00129,C0202,103,2025-02-03,Converted,2025-02-18,Newsletter
+L00130,C0398,105,2025-03-17,New,,Newsletter
+L00131,C0469,105,2025-03-28,Converted,2025-04-06,Website form
+L00132,C0138,103,2025-01-31,Contacted,,Landing page
+L00133,C0383,105,2025-03-07,Contacted,,Landing page
+L00134,C0589,103,2025-01-24,Qualified,,Landing page
+L00135,C0569,102,2025-02-06,New,,Newsletter
+L00136,C0462,105,2025-02-15,Lost,,Callback request
+L00137,C0140,102,2025-02-19,Lost,,Callback request
+L00138,C0419,105,2025-02-23,Converted,2025-03-09,Callback request
+L00139,C0172,101,2025-01-04,Converted,2025-01-11,Newsletter
+L00140,C0034,102,2025-03-10,Contacted,,Callback request
+L00141,C0580,106,2025-03-05,Qualified,,Website form
+L00142,C0587,101,2025-03-11,Converted,2025-03-22,Website form
+L00143,C0452,104,2025-02-24,New,,Landing page
+L00144,C0305,107,2025-01-05,Qualified,,Newsletter
+L00145,C0090,103,2025-01-16,Converted,2025-01-23,Landing page
+L00146,C0360,107,2025-03-20,Converted,2025-03-25,Landing page
+L00147,C0212,106,2025-01-08,Qualified,,Newsletter
+L00148,C0552,102,2025-02-07,Contacted,,Newsletter
+L00149,C0527,108,2025-03-28,Converted,2025-04-01,Callback request
+L00150,C0061,108,2025-03-25,New,,Landing page
+L00151,C0256,102,2025-02-11,Converted,2025-02-23,Callback request
+L00152,C0146,104,2025-02-04,Qualified,,Callback request
+L00153,C0463,101,2025-01-12,Contacted,,Newsletter
+L00154,C0378,103,2025-03-04,Contacted,,Website form
+L00155,C0096,106,2025-02-28,Converted,2025-03-11,Website form
+L00156,C0548,103,2025-02-24,Converted,2025-03-11,Newsletter
+L00157,C0331,107,2025-02-13,Qualified,,Landing page
+L00158,C0580,107,2025-02-13,Lost,,Website form
+L00159,C0048,101,2025-02-28,New,,Landing page
+L00160,C0452,103,2025-02-24,Contacted,,Landing page
+L00161,C0310,102,2025-02-05,New,,Newsletter
+L00162,C0257,101,2025-03-27,Lost,,Landing page
+L00163,C0054,103,2025-02-09,Converted,2025-02-16,Callback request
+L00164,C0094,105,2025-01-01,Contacted,,Website form
+L00165,C0136,104,2025-03-08,Converted,2025-03-08,Website form
+L00166,C0352,106,2025-02-24,Converted,2025-03-11,Website form
+L00167,C0235,103,2025-01-14,New,,Newsletter
+L00168,C0307,102,2025-01-18,Converted,2025-01-22,Website form
+L00169,C0544,104,2025-03-20,Converted,2025-04-03,Newsletter
+L00170,C0219,105,2025-01-20,Lost,,Callback request
+L00171,C0223,101,2025-01-13,New,,Website form
+L00172,C0394,103,2025-02-24,Contacted,,Landing page
+L00173,C0254,102,2025-01-11,Contacted,,Newsletter
+L00174,C0028,107,2025-03-26,Lost,,Landing page
+L00175,C0531,105,2025-01-25,Converted,2025-02-03,Website form
+L00176,C0246,104,2025-01-15,Contacted,,Website form
+L00177,C0541,107,2025-01-02,Lost,,Newsletter
+L00178,C0136,103,2025-03-14,Contacted,,Landing page
+L00179,C0483,108,2025-01-10,New,,Website form
+L00180,C0015,102,2025-01-06,Lost,,Callback request
+L00181,C0519,102,2025-03-06,Converted,2025-03-19,Callback request
+L00182,C0085,105,2025-03-10,Qualified,,Newsletter
+L00183,C0086,103,2025-03-07,Lost,,Landing page
+L00184,C0550,103,2025-03-17,Converted,2025-03-19,Newsletter
+L00185,C0448,106,2025-01-31,New,,Website form
+L00186,C0445,101,2025-03-20,Qualified,,Newsletter
+L00187,C0180,101,2025-01-18,Converted,2025-01-23,Callback request
+L00188,C0356,104,2025-02-03,New,,Landing page
+L00189,C0276,106,2025-01-16,Converted,2025-01-16,Newsletter
+L00190,C0440,102,2025-01-09,Contacted,,Website form
+L00191,C0509,103,2025-02-16,New,,Landing page
+L00192,C0377,102,2025-01-14,Lost,,Website form
+L00193,C0234,106,2025-01-01,New,,Website form
+L00194,C0251,101,2025-02-16,Contacted,,Landing page
+L00195,C0184,108,2025-01-05,Qualified,,Callback request
+L00196,C0230,103,2025-02-23,Lost,,Newsletter
+L00197,C0278,107,2025-03-15,Contacted,,Website form
+L00198,C0184,102,2025-03-08,Lost,,Callback request
+L00199,C0071,107,2025-02-06,Converted,2025-02-15,Newsletter
+L00200,C0089,104,2025-01-02,Contacted,,Newsletter
+L00201,C0578,106,2025-03-21,Contacted,,Newsletter
+L00202,C0506,108,2025-01-26,Converted,2025-02-12,Landing page
+L00203,C0155,101,2025-02-22,New,,Newsletter
+L00204,C0010,108,2025-01-01,Converted,2025-01-13,Newsletter
+L00205,C0107,102,2025-01-31,Contacted,,Website form
+L00206,C0146,105,2025-01-12,New,,Landing page
+L00207,C0533,103,2025-02-17,Qualified,,Website form
+L00208,C0595,101,2025-01-18,Converted,2025-01-30,Website form
+L00209,C0582,101,2025-03-26,Lost,,Landing page
+L00210,C0299,102,2025-02-10,Lost,,Callback request
+L00211,C0335,103,2025-02-04,Contacted,,Landing page
+L00212,C0140,106,2025-03-16,New,,Website form
+L00213,C0169,103,2025-02-10,Contacted,,Newsletter
+L00214,C0213,103,2025-03-01,Contacted,,Website form
+L00215,C0093,102,2025-03-29,Contacted,,Website form
+L00216,C0221,107,2025-02-11,New,,Landing page
+L00217,C0365,103,2025-01-07,Converted,2025-01-15,Landing page
+L00218,C0032,108,2025-02-27,Qualified,,Landing page
+L00219,C0097,103,2025-01-18,New,,Website form
+L00220,C0228,102,2025-02-21,Contacted,,Website form
+L00221,C0597,104,2025-01-10,New,,Website form
+L00222,C0203,107,2025-02-26,Converted,2025-02-28,Newsletter
+L00223,C0126,101,2025-03-01,New,,Callback request
+L00224,C0405,104,2025-02-18,Converted,2025-02-23,Newsletter
+L00225,C0220,107,2025-02-05,Contacted,,Landing page
+L00226,C0036,105,2025-03-20,Contacted,,Newsletter
+L00227,C0511,103,2025-03-12,Qualified,,Website form
+L00228,C0287,103,2025-02-23,New,,Landing page
+L00229,C0557,106,2025-02-18,Converted,2025-03-01,Callback request
+L00230,C0558,106,2025-02-14,Lost,,Newsletter
+L00231,C0398,102,2025-01-04,Contacted,,Landing page
+L00232,C0031,107,2025-02-05,New,,Callback request
+L00233,C0543,103,2025-03-16,Lost,,Landing page
+L00234,C0103,102,2025-01-31,Contacted,,Website form
+L00235,C0225,104,2025-02-19,Contacted,,Landing page
+L00236,C0181,102,2025-02-10,Converted,2025-02-21,Website form
+L00237,C0361,108,2025-03-14,New,,Landing page
+L00238,C0505,104,2025-01-23,Qualified,,Website form
+L00239,C0058,102,2025-01-29,New,,Callback request
+L00240,C0001,103,2025-03-20,Contacted,,Landing page
+L00241,C0349,105,2025-02-11,New,,Landing page
+L00242,C0146,106,2025-03-09,Lost,,Website form
+L00243,C0383,105,2025-03-26,Contacted,,Website form
+L00244,C0345,103,2025-01-18,Lost,,Callback request
+L00245,C0499,105,2025-01-23,Converted,2025-02-09,Newsletter
+L00246,C0229,105,2025-01-23,Contacted,,Newsletter
+L00247,C0131,102,2025-01-01,Lost,,Callback request
+L00248,C0582,101,2025-03-19,Contacted,,Landing page
+L00249,C0580,101,2025-03-05,New,,Website form
+L00250,C0244,103,2025-02-10,New,,Website form
+L00251,C0344,103,2025-02-03,Contacted,,Website form
+L00252,C0359,102,2025-01-14,Converted,2025-01-15,Callback request
+L00253,C0449,106,2025-01-22,Lost,,Callback request
+L00254,C0388,103,2025-02-18,New,,Callback request
+L00255,C0592,105,2025-03-29,Contacted,,Callback request
+L00256,C0076,106,2025-01-05,Contacted,,Newsletter
+L00257,C0268,108,2025-01-10,Contacted,,Callback request
+L00258,C0165,106,2025-03-12,Lost,,Website form
+L00259,C0347,104,2025-03-20,Lost,,Website form
+L00260,C0442,108,2025-01-22,Qualified,,Callback request
+L00261,C0161,101,2025-02-12,Contacted,,Landing page
+L00262,C0420,105,2025-03-11,Contacted,,Newsletter
+L00263,C0305,102,2025-01-07,Contacted,,Callback request
+L00264,C0158,101,2025-01-01,Contacted,,Newsletter
+L00265,C0492,102,2025-01-04,Contacted,,Newsletter
+L00266,C0084,103,2025-01-15,Contacted,,Callback request
+L00267,C0483,104,2025-03-26,Contacted,,Callback request
+L00268,C0190,103,2025-02-18,Contacted,,Callback request
+L00269,C0046,102,2025-03-01,Contacted,,Newsletter
+L00270,C0578,101,2025-03-31,Converted,2025-04-02,Newsletter
+L00271,C0555,103,2025-03-17,Contacted,,Website form
+L00272,C0397,106,2025-02-23,Lost,,Callback request
+L00273,C0587,107,2025-03-02,Contacted,,Callback request
+L00274,C0036,104,2025-03-08,Converted,2025-03-12,Website form
+L00275,C0460,102,2025-01-22,Lost,,Landing page
+L00276,C0130,101,2025-01-11,Lost,,Callback request
+L00277,C0207,108,2025-03-22,New,,Newsletter
+L00278,C0328,107,2025-01-09,New,,Callback request
+L00279,C0566,103,2025-02-05,Qualified,,Website form
+L00280,C0536,106,2025-01-15,Contacted,,Landing page
+L00281,C0581,104,2025-01-13,Lost,,Website form
+L00282,C0293,107,2025-02-14,Lost,,Newsletter
+L00283,C0393,105,2025-03-15,Qualified,,Website form
+L00284,C0177,102,2025-01-19,Qualified,,Callback request
+L00285,C0040,103,2025-02-12,Converted,2025-02-13,Callback request
+L00286,C0276,107,2025-01-03,Contacted,,Newsletter
+L00287,C0319,102,2025-03-04,Lost,,Website form
+L00288,C0234,102,2025-02-26,Converted,2025-03-08,Newsletter
+L00289,C0427,105,2025-01-12,New,,Landing page
+L00290,C0417,106,2025-03-08,Lost,,Website form
+L00291,C0528,106,2025-01-09,Contacted,,Callback request
+L00292,C0139,106,2025-03-09,Lost,,Website form
+L00293,C0178,102,2025-01-26,Converted,2025-02-02,Website form
+L00294,C0468,101,2025-02-16,Converted,2025-02-24,Newsletter
+L00295,C0476,104,2025-03-23,Lost,,Website form
+L00296,C0248,103,2025-03-18,Qualified,,Callback request
+L00297,C0565,103,2025-01-21,Converted,2025-01-29,Website form
+L00298,C0292,101,2025-01-07,New,,Landing page
+L00299,C0227,105,2025-03-28,Contacted,,Callback request
+L00300,C0526,101,2025-03-29,New,,Landing page
+L00301,C0178,105,2025-01-02,Contacted,,Newsletter
+L00302,C0282,103,2025-02-18,Lost,,Callback request
+L00303,C0259,102,2025-02-08,Converted,2025-02-20,Website form
+L00304,C0008,104,2025-03-26,Lost,,Newsletter
+L00305,C0575,105,2025-03-19,Contacted,,Website form
+L00306,C0494,101,2025-02-05,Converted,2025-02-13,Newsletter
+L00307,C0306,102,2025-03-08,Converted,2025-03-09,Callback request
+L00308,C0328,105,2025-01-04,Converted,2025-01-13,Newsletter
+L00309,C0429,103,2025-01-05,Qualified,,Landing page
+L00310,C0352,106,2025-01-29,Converted,2025-02-13,Newsletter
+L00311,C0520,103,2025-01-22,Converted,2025-02-08,Landing page
+L00312,C0301,101,2025-01-17,Converted,2025-02-03,Landing page
+L00313,C0344,105,2025-01-29,Contacted,,Newsletter
+L00314,C0431,106,2025-02-12,Contacted,,Newsletter
+L00315,C0475,107,2025-03-02,New,,Website form
+L00316,C0484,107,2025-03-06,New,,Callback request
+L00317,C0543,102,2025-01-07,Lost,,Landing page
+L00318,C0141,108,2025-02-13,Contacted,,Callback request
+L00319,C0147,103,2025-01-24,Converted,2025-02-08,Newsletter
+L00320,C0182,103,2025-01-08,New,,Newsletter
+L00321,C0215,106,2025-01-22,Qualified,,Landing page
+L00322,C0502,106,2025-01-12,New,,Callback request
+L00323,C0440,103,2025-03-03,Contacted,,Website form
+L00324,C0547,102,2025-02-17,Lost,,Newsletter
+L00325,C0544,102,2025-03-28,New,,Landing page
+L00326,C0232,105,2025-02-14,Contacted,,Website form
+L00327,C0393,104,2025-02-09,New,,Website form
+L00328,C0306,108,2025-02-28,Converted,2025-03-16,Newsletter
+L00329,C0445,107,2025-01-18,Contacted,,Callback request
+L00330,C0368,106,2025-01-22,Lost,,Callback request
+L00331,C0020,102,2025-01-17,Contacted,,Website form
+L00332,C0517,102,2025-02-16,Converted,2025-02-17,Callback request
+L00333,C0262,106,2025-03-21,New,,Website form
+L00334,C0111,105,2025-01-03,New,,Website form
+L00335,C0427,103,2025-01-16,Qualified,,Callback request
+L00336,C0157,102,2025-03-29,Converted,2025-04-07,Callback request
+L00337,C0104,105,2025-02-04,Qualified,,Landing page
+L00338,C0429,107,2025-01-14,Qualified,,Website form
+L00339,C0290,101,2025-01-14,Qualified,,Landing page
+L00340,C0270,107,2025-01-26,Contacted,,Callback request
+L00341,C0303,102,2025-03-12,Qualified,,Landing page
+L00342,C0493,103,2025-01-01,New,,Website form
+L00343,C0114,107,2025-03-27,Qualified,,Website form
+L00344,C0524,101,2025-01-13,Lost,,Landing page
+L00345,C0468,108,2025-02-07,Contacted,,Website form
+L00346,C0103,106,2025-01-06,Lost,,Newsletter
+L00347,C0321,103,2025-01-15,New,,Website form
+L00348,C0010,107,2025-03-26,Converted,2025-04-05,Newsletter
+L00349,C0449,108,2025-02-04,Lost,,Website form
+L00350,C0382,106,2025-01-24,New,,Callback request
+L00351,C0468,102,2025-02-19,Converted,2025-03-06,Callback request
+L00352,C0171,101,2025-03-31,Converted,2025-04-05,Website form
+L00353,C0427,107,2025-03-03,Converted,2025-03-17,Landing page
+L00354,C0389,106,2025-03-20,New,,Landing page
+L00355,C0495,108,2025-01-15,Lost,,Callback request
+L00356,C0048,101,2025-03-25,Contacted,,Landing page
+L00357,C0347,104,2025-03-30,Converted,2025-04-02,Callback request
+L00358,C0255,104,2025-03-26,Converted,2025-04-07,Landing page
+L00359,C0572,107,2025-03-20,New,,Landing page
+L00360,C0518,107,2025-03-05,Lost,,Website form
+L00361,C0504,103,2025-02-12,Lost,,Website form
+L00362,C0520,102,2025-03-24,Contacted,,Landing page
+L00363,C0081,103,2025-03-15,Qualified,,Callback request
+L00364,C0458,103,2025-03-05,Converted,2025-03-05,Website form
+L00365,C0414,103,2025-03-13,Qualified,,Website form
+L00366,C0312,107,2025-03-13,Contacted,,Callback request
+L00367,C0350,103,2025-01-07,Converted,2025-01-21,Newsletter
+L00368,C0574,106,2025-03-18,Qualified,,Newsletter
+L00369,C0464,101,2025-03-26,Contacted,,Newsletter
+L00370,C0364,107,2025-02-07,Qualified,,Newsletter
+L00371,C0109,101,2025-01-22,Qualified,,Callback request
+L00372,C0110,102,2025-01-26,New,,Callback request
+L00373,C0221,103,2025-01-25,Converted,2025-01-28,Callback request
+L00374,C0048,108,2025-03-28,Qualified,,Callback request
+L00375,C0469,105,2025-03-06,New,,Callback request
+L00376,C0005,104,2025-01-07,Qualified,,Callback request
+L00377,C0600,104,2025-03-07,Converted,2025-03-12,Landing page
+L00378,C0132,101,2025-03-26,Qualified,,Newsletter
+L00379,C0517,107,2025-02-23,Lost,,Landing page
+L00380,C0281,103,2025-02-13,Lost,,Callback request
+L00381,C0137,102,2025-03-19,Converted,2025-04-04,Newsletter
+L00382,C0561,107,2025-03-12,Converted,2025-03-18,Landing page
+L00383,C0298,105,2025-03-28,New,,Landing page
+L00384,C0516,104,2025-03-23,Contacted,,Website form
+L00385,C0361,104,2025-03-16,Qualified,,Callback request
+L00386,C0547,102,2025-02-24,Converted,2025-03-12,Website form
+L00387,C0026,103,2025-01-07,Converted,2025-01-13,Newsletter
+L00388,C0165,108,2025-03-29,Contacted,,Website form
+L00389,C0303,102,2025-03-11,New,,Callback request
+L00390,C0105,105,2025-03-28,Converted,2025-04-04,Callback request
+L00391,C0244,104,2025-03-31,Contacted,,Website form
+L00392,C0391,103,2025-03-29,Contacted,,Website form
+L00393,C0014,106,2025-01-26,Qualified,,Callback request
+L00394,C0231,107,2025-03-24,Contacted,,Landing page
+L00395,C0199,102,2025-01-23,Lost,,Website form
+L00396,C0192,108,2025-03-07,New,,Website form
+L00397,C0439,102,2025-02-03,New,,Newsletter
+L00398,C0006,103,2025-01-20,New,,Newsletter
+L00399,C0053,106,2025-03-22,Qualified,,Newsletter
+L00400,C0503,106,2025-03-12,Contacted,,Newsletter
+L00401,C0539,102,2025-01-24,Qualified,,Landing page
+L00402,C0426,104,2025-02-21,New,,Landing page
+L00403,C0219,105,2025-02-12,Contacted,,Landing page
+L00404,C0544,103,2025-03-13,Converted,2025-03-13,Website form
+L00405,C0355,103,2025-03-24,Qualified,,Landing page
+L00406,C0041,105,2025-02-11,Contacted,,Website form
+L00407,C0396,102,2025-02-06,New,,Newsletter
+L00408,C0527,106,2025-02-27,Qualified,,Newsletter
+L00409,C0198,103,2025-01-11,Lost,,Landing page
+L00410,C0551,104,2025-03-22,New,,Landing page
+L00411,C0435,107,2025-01-27,Qualified,,Callback request
+L00412,C0074,106,2025-01-20,New,,Newsletter
+L00413,C0039,101,2025-01-07,New,,Newsletter
+L00414,C0572,101,2025-01-30,Lost,,Callback request
+L00415,C0398,103,2025-02-21,Qualified,,Website form
+L00416,C0399,105,2025-03-10,New,,Website form
+L00417,C0600,101,2025-01-10,Contacted,,Website form
+L00418,C0297,106,2025-02-08,Qualified,,Newsletter
+L00419,C0449,103,2025-03-26,New,,Landing page
+L00420,C0547,102,2025-02-20,Converted,2025-03-09,Newsletter
+L00421,C0148,102,2025-03-24,Contacted,,Website form
+L00422,C0567,107,2025-01-19,New,,Website form
+L00423,C0587,104,2025-03-10,Qualified,,Website form
+L00424,C0313,102,2025-02-14,Contacted,,Landing page
+L00425,C0165,102,2025-03-20,Converted,2025-03-26,Website form
+L00426,C0186,105,2025-03-14,Lost,,Callback request
+L00427,C0563,101,2025-03-27,New,,Website form
+L00428,C0203,106,2025-03-04,Lost,,Newsletter
+L00429,C0132,105,2025-01-31,New,,Website form
+L00430,C0199,103,2025-02-27,Contacted,,Newsletter
+L00431,C0599,102,2025-03-14,Contacted,,Newsletter
+L00432,C0439,102,2025-02-10,Contacted,,Landing page
+L00433,C0447,102,2025-02-16,New,,Newsletter
+L00434,C0492,103,2025-02-15,Converted,2025-03-02,Website form
+L00435,C0180,105,2025-01-11,Converted,2025-01-15,Landing page
+L00436,C0270,106,2025-03-22,New,,Website form
+L00437,C0020,107,2025-03-22,New,,Callback request
+L00438,C0218,107,2025-03-12,Contacted,,Callback request
+L00439,C0153,103,2025-01-29,Lost,,Newsletter
+L00440,C0138,103,2025-03-07,New,,Newsletter
+L00441,C0515,101,2025-01-31,Converted,2025-02-05,Landing page
+L00442,C0457,102,2025-03-14,Lost,,Landing page
+L00443,C0496,108,2025-01-06,Contacted,,Callback request
+L00444,C0238,101,2025-02-17,Contacted,,Landing page
+L00445,C0531,107,2025-02-16,Contacted,,Callback request
+L00446,C0048,101,2025-03-25,Contacted,,Newsletter
+L00447,C0270,104,2025-03-14,New,,Callback request
+L00448,C0375,104,2025-01-10,Qualified,,Callback request
+L00449,C0229,104,2025-02-15,Converted,2025-02-26,Callback request
+L00450,C0494,107,2025-01-01,Qualified,,Landing page
+L00451,C0451,102,2025-01-10,Qualified,,Newsletter
+L00452,C0217,102,2025-01-21,Contacted,,Website form
+L00453,C0236,103,2025-02-12,Converted,2025-02-27,Callback request
+L00454,C0491,102,2025-01-21,Converted,2025-02-03,Website form
+L00455,C0250,101,2025-03-15,Qualified,,Landing page
+L00456,C0525,101,2025-03-15,New,,Landing page
+L00457,C0265,108,2025-03-08,Lost,,Website form
+L00458,C0291,108,2025-01-28,Qualified,,Callback request
+L00459,C0494,102,2025-02-22,Qualified,,Landing page
+L00460,C0524,102,2025-03-29,Contacted,,Callback request
+L00461,C0071,102,2025-02-19,New,,Website form
+L00462,C0208,104,2025-03-06,Converted,2025-03-10,Website form
+L00463,C0182,103,2025-03-20,Qualified,,Website form
+L00464,C0096,104,2025-01-17,Lost,,Website form
+L00465,C0442,104,2025-02-17,Lost,,Callback request
+L00466,C0235,108,2025-03-03,Converted,2025-03-15,Newsletter
+L00467,C0590,101,2025-01-18,Contacted,,Landing page
+L00468,C0086,102,2025-03-11,Contacted,,Landing page
+L00469,C0006,105,2025-01-01,Qualified,,Website form
+L00470,C0533,101,2025-03-25,Contacted,,Newsletter
+L00471,C0419,103,2025-01-20,Contacted,,Newsletter
+L00472,C0268,107,2025-02-24,Qualified,,Newsletter
+L00473,C0407,106,2025-02-22,Qualified,,Callback request
+L00474,C0184,103,2025-03-13,Qualified,,Newsletter
+L00475,C0592,103,2025-02-20,Converted,2025-02-23,Landing page
+L00476,C0458,106,2025-01-21,New,,Callback request
+L00477,C0347,106,2025-03-20,Converted,2025-03-21,Landing page
+L00478,C0399,108,2025-01-01,Converted,2025-01-05,Callback request
+L00479,C0446,101,2025-02-03,Contacted,,Website form
+L00480,C0039,106,2025-02-21,Qualified,,Newsletter
+L00481,C0059,108,2025-01-23,Converted,2025-02-06,Website form
+L00482,C0207,107,2025-03-08,Contacted,,Website form
+L00483,C0523,104,2025-01-30,Qualified,,Website form
+L00484,C0369,102,2025-01-01,Lost,,Website form
+L00485,C0283,106,2025-02-15,Converted,2025-02-27,Landing page
+L00486,C0531,101,2025-01-09,Lost,,Newsletter
+L00487,C0573,107,2025-02-14,Contacted,,Newsletter
+L00488,C0232,105,2025-01-25,Qualified,,Callback request
+L00489,C0589,101,2025-01-23,Contacted,,Website form
+L00490,C0573,101,2025-02-07,Contacted,,Website form
+L00491,C0526,108,2025-03-10,Converted,2025-03-28,Newsletter
+L00492,C0454,108,2025-03-14,Qualified,,Landing page
+L00493,C0348,108,2025-02-28,Converted,2025-03-18,Website form
+L00494,C0494,101,2025-01-09,Contacted,,Landing page
+L00495,C0236,106,2025-02-22,Lost,,Website form
+L00496,C0270,102,2025-01-12,Contacted,,Newsletter
+L00497,C0078,104,2025-01-23,Qualified,,Newsletter
+L00498,C0224,107,2025-02-04,New,,Landing page
+L00499,C0511,106,2025-01-31,Converted,2025-02-08,Landing page
+L00500,C0235,102,2025-02-01,Converted,2025-02-12,Landing page
+L00501,C0110,101,2025-01-11,Converted,2025-01-26,Website form
+L00502,C0555,108,2025-03-03,Contacted,,Newsletter
+L00503,C0505,107,2025-03-15,Lost,,Callback request
+L00504,C0188,108,2025-03-07,Contacted,,Landing page
+L00505,C0591,101,2025-03-09,Converted,2025-03-24,Website form
+L00506,C0515,103,2025-03-29,Converted,2025-04-12,Website form
+L00507,C0531,103,2025-03-30,New,,Landing page
+L00508,C0389,104,2025-02-11,Contacted,,Newsletter
+L00509,C0192,104,2025-01-31,Contacted,,Newsletter
+L00510,C0375,102,2025-02-24,Contacted,,Newsletter
+L00511,C0374,107,2025-02-05,Qualified,,Landing page
+L00512,C0590,105,2025-01-13,Converted,2025-01-20,Callback request
+L00513,C0391,102,2025-01-20,Qualified,,Website form
+L00514,C0181,103,2025-01-18,Lost,,Newsletter
+L00515,C0499,103,2025-03-13,Lost,,Website form
+L00516,C0408,101,2025-01-21,New,,Newsletter
+L00517,C0488,107,2025-01-13,Qualified,,Newsletter
+L00518,C0267,103,2025-03-13,Qualified,,Newsletter
+L00519,C0353,101,2025-01-16,Contacted,,Landing page
+L00520,C0591,104,2025-03-25,Qualified,,Newsletter
+L00521,C0364,103,2025-03-07,Qualified,,Callback request
+L00522,C0081,103,2025-02-06,Qualified,,Landing page
+L00523,C0172,105,2025-02-13,Contacted,,Callback request
+L00524,C0074,101,2025-02-13,Contacted,,Newsletter
+L00525,C0299,105,2025-03-19,Converted,2025-03-27,Callback request
+L00526,C0372,106,2025-03-08,Lost,,Callback request
+L00527,C0172,102,2025-01-03,New,,Landing page
+L00528,C0258,108,2025-03-31,Converted,2025-04-06,Landing page
+L00529,C0407,101,2025-01-09,Lost,,Callback request
+L00530,C0562,101,2025-02-20,Qualified,,Website form
+L00531,C0107,102,2025-01-20,New,,Callback request
+L00532,C0317,102,2025-02-06,Qualified,,Landing page
+L00533,C0135,104,2025-01-22,New,,Newsletter
+L00534,C0334,107,2025-03-01,Lost,,Newsletter
+L00535,C0562,103,2025-03-31,Qualified,,Callback request
+L00536,C0578,103,2025-03-23,Converted,2025-04-01,Newsletter
+L00537,C0494,104,2025-01-12,Qualified,,Newsletter
+L00538,C0423,102,2025-02-08,New,,Landing page
+L00539,C0353,102,2025-03-10,New,,Callback request
+L00540,C0489,102,2025-02-25,Converted,2025-03-04,Website form
+L00541,C0562,103,2025-02-22,Lost,,Callback request
+L00542,C0405,102,2025-03-24,Contacted,,Callback request
+L00543,C0226,102,2025-02-24,Qualified,,Newsletter
+L00544,C0292,105,2025-03-10,Converted,2025-03-23,Landing page
+L00545,C0071,102,2025-02-07,New,,Callback request
+L00546,C0464,102,2025-03-21,Qualified,,Newsletter
+L00547,C0020,102,2025-03-10,New,,Website form
+L00548,C0289,102,2025-02-26,Converted,2025-03-05,Website form
+L00549,C0155,101,2025-01-28,Contacted,,Newsletter
+L00550,C0511,108,2025-03-01,Converted,2025-03-02,Newsletter
+L00551,C0083,107,2025-01-19,New,,Callback request
+L00552,C0074,104,2025-01-24,New,,Newsletter
+L00553,C0391,107,2025-01-16,Lost,,Landing page
+L00554,C0395,106,2025-02-26,Contacted,,Website form
+L00555,C0204,103,2025-01-13,Qualified,,Landing page
+L00556,C0485,103,2025-02-09,Lost,,Landing page
+L00557,C0044,106,2025-03-12,Qualified,,Newsletter
+L00558,C0493,105,2025-01-26,Contacted,,Website form
+L00559,C0224,108,2025-01-31,Converted,2025-02-10,Website form
+L00560,C0172,106,2025-03-16,New,,Landing page
+L00561,C0010,108,2025-03-16,Converted,2025-03-31,Landing page
+L00562,C0381,106,2025-02-01,New,,Website form
+L00563,C0347,108,2025-03-22,New,,Newsletter
+L00564,C0158,105,2025-01-14,New,,Landing page
+L00565,C0325,108,2025-03-24,Converted,2025-04-07,Landing page
+L00566,C0022,105,2025-02-15,Converted,2025-02-23,Website form
+L00567,C0497,105,2025-03-13,Contacted,,Callback request
+L00568,C0195,104,2025-03-11,Contacted,,Callback request
+L00569,C0282,107,2025-03-18,Lost,,Landing page
+L00570,C0071,104,2025-02-27,Contacted,,Newsletter
+L00571,C0555,103,2025-01-01,Converted,2025-01-17,Callback request
+L00572,C0190,107,2025-03-21,Lost,,Landing page
+L00573,C0329,106,2025-03-26,Lost,,Callback request
+L00574,C0195,104,2025-03-05,Converted,2025-03-09,Newsletter
+L00575,C0331,103,2025-02-11,New,,Website form
+L00576,C0045,107,2025-01-17,New,,Website form
+L00577,C0207,101,2025-01-25,New,,Callback request
+L00578,C0502,104,2025-03-31,Qualified,,Website form
+L00579,C0376,102,2025-01-10,New,,Landing page
+L00580,C0504,108,2025-01-11,Qualified,,Website form
+L00581,C0370,104,2025-02-23,Converted,2025-02-24,Newsletter
+L00582,C0542,101,2025-01-10,Converted,2025-01-12,Landing page
+L00583,C0532,101,2025-01-30,Qualified,,Landing page
+L00584,C0198,104,2025-02-01,Qualified,,Landing page
+L00585,C0572,106,2025-02-23,Converted,2025-03-13,Newsletter
+L00586,C0470,105,2025-02-24,Lost,,Landing page
+L00587,C0185,104,2025-03-06,Contacted,,Landing page
+L00588,C0547,108,2025-02-26,Lost,,Newsletter
+L00589,C0564,108,2025-02-11,Converted,2025-02-24,Callback request
+L00590,C0332,105,2025-03-14,Qualified,,Callback request
+L00591,C0564,108,2025-02-02,Contacted,,Callback request
+L00592,C0459,108,2025-01-01,Converted,2025-01-10,Website form
+L00593,C0531,102,2025-02-08,New,,Landing page
+L00594,C0220,107,2025-01-03,Converted,2025-01-11,Landing page
+L00595,C0097,101,2025-02-15,New,,Newsletter
+L00596,C0376,107,2025-02-01,Contacted,,Newsletter
+L00597,C0095,104,2025-03-14,Lost,,Website form
+L00598,C0333,106,2025-01-23,Qualified,,Website form
+L00599,C0308,101,2025-03-15,Contacted,,Website form
+L00600,C0343,103,2025-02-25,Contacted,,Website form
+L00601,C0233,106,2025-03-19,Lost,,Callback request
+L00602,C0056,103,2025-01-06,Contacted,,Landing page
+L00603,C0335,104,2025-01-29,New,,Callback request
+L00604,C0457,106,2025-03-15,Qualified,,Landing page
+L00605,C0443,102,2025-02-20,New,,Newsletter
+L00606,C0085,103,2025-01-07,Qualified,,Newsletter
+L00607,C0088,103,2025-02-25,Converted,2025-03-01,Landing page
+L00608,C0493,104,2025-03-04,Contacted,,Landing page
+L00609,C0575,105,2025-03-09,Contacted,,Website form
+L00610,C0273,106,2025-02-11,Converted,2025-03-01,Website form
+L00611,C0116,105,2025-02-24,Contacted,,Landing page
+L00612,C0329,103,2025-03-25,New,,Newsletter
+L00613,C0174,108,2025-03-20,Converted,2025-04-03,Landing page
+L00614,C0452,101,2025-01-30,New,,Newsletter
+L00615,C0160,106,2025-01-11,New,,Website form
+L00616,C0249,108,2025-01-19,Lost,,Newsletter
+L00617,C0015,103,2025-01-15,Contacted,,Callback request
+L00618,C0024,103,2025-03-10,Contacted,,Newsletter
+L00619,C0562,104,2025-01-19,Converted,2025-01-19,Callback request
+L00620,C0597,107,2025-03-09,New,,Landing page
+L00621,C0062,102,2025-03-31,Qualified,,Website form
+L00622,C0477,105,2025-01-02,New,,Newsletter
+L00623,C0369,107,2025-01-03,Contacted,,Callback request
+L00624,C0237,108,2025-03-07,Lost,,Website form
+L00625,C0324,104,2025-03-18,Qualified,,Landing page
+L00626,C0204,104,2025-02-28,Qualified,,Website form
+L00627,C0041,102,2025-03-09,Contacted,,Callback request
+L00628,C0403,106,2025-01-03,Contacted,,Newsletter
+L00629,C0364,105,2025-01-31,Lost,,Newsletter
+L00630,C0064,105,2025-02-19,Lost,,Website form
+L00631,C0569,108,2025-01-29,New,,Callback request
+L00632,C0141,101,2025-02-18,Qualified,,Landing page
+L00633,C0428,102,2025-01-20,Contacted,,Newsletter
+L00634,C0338,103,2025-01-17,Contacted,,Landing page
+L00635,C0595,104,2025-01-26,Lost,,Newsletter
+L00636,C0537,107,2025-02-25,Lost,,Landing page
+L00637,C0579,107,2025-02-10,New,,Website form
+L00638,C0189,103,2025-01-19,Converted,2025-01-29,Callback request
+L00639,C0422,103,2025-03-23,Lost,,Newsletter
+L00640,C0156,106,2025-01-14,New,,Website form
+L00641,C0274,105,2025-03-20,Contacted,,Landing page
+L00642,C0237,105,2025-02-15,New,,Callback request
+L00643,C0138,104,2025-03-19,Qualified,,Newsletter
+L00644,C0189,107,2025-03-04,Qualified,,Landing page
+L00645,C0198,102,2025-02-22,Converted,2025-02-22,Newsletter
+L00646,C0423,102,2025-03-27,Lost,,Landing page
+L00647,C0068,102,2025-02-26,Lost,,Callback request
+L00648,C0333,107,2025-02-01,Contacted,,Website form
+L00649,C0390,106,2025-02-20,Qualified,,Website form
+L00650,C0534,101,2025-02-28,Converted,2025-03-01,Landing page
+L00651,C0532,104,2025-01-06,Qualified,,Website form
+L00652,C0195,102,2025-02-20,Lost,,Newsletter
+L00653,C0473,102,2025-02-07,Qualified,,Website form
+L00654,C0530,107,2025-03-01,Converted,2025-03-15,Website form
+L00655,C0513,101,2025-03-16,Lost,,Landing page
+L00656,C0403,103,2025-02-27,New,,Callback request
+L00657,C0207,107,2025-01-12,Contacted,,Landing page
+L00658,C0127,101,2025-02-27,Converted,2025-03-01,Callback request
+L00659,C0524,105,2025-01-21,Contacted,,Callback request
+L00660,C0045,106,2025-02-12,Qualified,,Landing page
+L00661,C0167,107,2025-01-23,Converted,2025-01-24,Callback request
+L00662,C0316,103,2025-02-27,Contacted,,Landing page
+L00663,C0121,107,2025-01-26,New,,Newsletter
+L00664,C0013,103,2025-03-05,Qualified,,Website form
+L00665,C0506,102,2025-03-17,Converted,2025-03-31,Callback request
+L00666,C0453,101,2025-03-18,New,,Newsletter
+L00667,C0571,107,2025-01-27,New,,Landing page
+L00668,C0057,105,2025-01-05,New,,Website form
+L00669,C0592,107,2025-02-08,Contacted,,Website form
+L00670,C0051,101,2025-01-23,New,,Newsletter
+L00671,C0587,106,2025-01-23,Lost,,Newsletter
+L00672,C0037,101,2025-02-08,Contacted,,Callback request
+L00673,C0070,106,2025-03-12,New,,Callback request
+L00674,C0138,101,2025-02-05,Contacted,,Callback request
+L00675,C0538,102,2025-01-27,Qualified,,Website form
+L00676,C0586,106,2025-03-22,Qualified,,Website form
+L00677,C0496,106,2025-03-19,Lost,,Newsletter
+L00678,C0438,105,2025-02-10,Contacted,,Newsletter
+L00679,C0133,105,2025-03-05,Qualified,,Callback request
+L00680,C0505,106,2025-03-20,Contacted,,Newsletter
+L00681,C0199,101,2025-01-04,Qualified,,Website form
+L00682,C0213,106,2025-02-23,Contacted,,Newsletter
+L00683,C0359,104,2025-03-23,Contacted,,Landing page
+L00684,C0289,102,2025-01-09,Contacted,,Newsletter
+L00685,C0007,101,2025-02-12,Contacted,,Website form
+L00686,C0180,102,2025-02-13,Lost,,Callback request
+L00687,C0486,106,2025-03-24,New,,Landing page
+L00688,C0472,107,2025-03-10,Lost,,Callback request
+L00689,C0424,108,2025-01-08,Converted,2025-01-17,Newsletter
+L00690,C0569,104,2025-01-27,Qualified,,Newsletter
+L00691,C0363,101,2025-01-20,Contacted,,Website form
+L00692,C0348,108,2025-03-22,Qualified,,Landing page
+L00693,C0585,105,2025-01-24,Qualified,,Newsletter
+L00694,C0323,105,2025-02-04,Contacted,,Callback request
+L00695,C0244,103,2025-02-08,Contacted,,Newsletter
+L00696,C0180,101,2025-01-05,Converted,2025-01-07,Callback request
+L00697,C0519,101,2025-03-03,Lost,,Landing page
+L00698,C0195,103,2025-03-03,Converted,2025-03-19,Newsletter
+L00699,C0336,102,2025-01-13,Converted,2025-01-29,Landing page
+L00700,C0211,106,2025-02-28,Contacted,,Website form
+L00701,C0005,103,2025-01-06,Converted,2025-01-08,Newsletter
+L00702,C0479,107,2025-01-14,Qualified,,Newsletter
+L00703,C0024,104,2025-02-09,Converted,2025-02-15,Newsletter
+L00704,C0206,102,2025-02-05,Qualified,,Callback request
+L00705,C0121,102,2025-01-21,Contacted,,Website form
+L00706,C0574,104,2025-01-27,Qualified,,Newsletter
+L00707,C0278,102,2025-02-06,Qualified,,Landing page
+L00708,C0073,103,2025-02-13,Qualified,,Website form
+L00709,C0134,101,2025-03-28,New,,Callback request
+L00710,C0056,101,2025-02-20,New,,Callback request
+L00711,C0365,103,2025-01-26,Converted,2025-02-12,Website form
+L00712,C0477,104,2025-01-12,Converted,2025-01-26,Website form
+L00713,C0467,103,2025-03-24,Converted,2025-04-07,Callback request
+L00714,C0238,108,2025-01-19,Lost,,Newsletter
+L00715,C0373,103,2025-03-31,Lost,,Newsletter
+L00716,C0333,103,2025-01-04,New,,Website form
+L00717,C0360,103,2025-01-22,Contacted,,Newsletter
+L00718,C0589,101,2025-01-14,Contacted,,Website form
+L00719,C0334,104,2025-01-10,Converted,2025-01-27,Callback request
+L00720,C0411,104,2025-01-31,Qualified,,Landing page
+L00721,C0494,103,2025-02-13,Contacted,,Callback request
+L00722,C0446,104,2025-02-13,Qualified,,Landing page
+L00723,C0178,105,2025-01-10,Converted,2025-01-28,Callback request
+L00724,C0118,104,2025-03-01,Contacted,,Website form
+L00725,C0456,102,2025-02-21,New,,Website form
+L00726,C0389,103,2025-03-24,Converted,2025-03-26,Landing page
+L00727,C0143,107,2025-03-23,Converted,2025-03-27,Landing page
+L00728,C0464,104,2025-02-19,Qualified,,Callback request
+L00729,C0201,102,2025-02-10,Contacted,,Newsletter
+L00730,C0446,105,2025-02-14,Lost,,Website form
+L00731,C0523,103,2025-01-17,Lost,,Website form
+L00732,C0379,107,2025-01-07,New,,Newsletter
+L00733,C0113,107,2025-01-04,Contacted,,Callback request
+L00734,C0326,105,2025-02-21,Contacted,,Landing page
+L00735,C0178,103,2025-01-25,Qualified,,Newsletter
+L00736,C0428,102,2025-03-27,New,,Website form
+L00737,C0074,105,2025-01-19,Converted,2025-02-03,Callback request
+L00738,C0140,101,2025-03-24,Converted,2025-04-07,Callback request
+L00739,C0185,103,2025-02-24,Qualified,,Callback request
+L00740,C0394,103,2025-01-24,Contacted,,Website form
+L00741,C0592,104,2025-01-31,Converted,2025-02-08,Callback request
+L00742,C0560,104,2025-01-05,Lost,,Callback request
+L00743,C0378,101,2025-03-03,Lost,,Website form
+L00744,C0146,106,2025-03-09,Lost,,Newsletter
+L00745,C0477,104,2025-03-08,Lost,,Website form
+L00746,C0252,103,2025-03-26,Lost,,Website form
+L00747,C0553,106,2025-02-09,Qualified,,Newsletter
+L00748,C0548,106,2025-03-02,Qualified,,Callback request
+L00749,C0588,106,2025-02-23,Contacted,,Newsletter
+L00750,C0297,102,2025-03-30,Lost,,Newsletter
+L00751,C0578,102,2025-03-22,Qualified,,Landing page
+L00752,C0587,101,2025-02-07,Converted,2025-02-07,Newsletter
+L00753,C0497,101,2025-03-06,New,,Newsletter
+L00754,C0259,102,2025-02-05,Contacted,,Newsletter
+L00755,C0015,106,2025-03-19,New,,Landing page
+L00756,C0458,103,2025-01-23,Contacted,,Landing page
+L00757,C0497,102,2025-03-09,Lost,,Newsletter
+L00758,C0087,108,2025-03-18,Lost,,Landing page
+L00759,C0508,106,2025-02-22,Converted,2025-03-01,Callback request
+L00760,C0172,102,2025-02-14,New,,Newsletter
+L00761,C0119,101,2025-03-01,Contacted,,Newsletter
+L00762,C0488,106,2025-03-10,Contacted,,Callback request
+L00763,C0486,102,2025-03-09,Lost,,Website form
+L00764,C0296,108,2025-02-27,Contacted,,Newsletter
+L00765,C0543,105,2025-01-06,New,,Newsletter
+L00766,C0443,105,2025-03-25,Lost,,Newsletter
+L00767,C0277,102,2025-01-13,Contacted,,Callback request
+L00768,C0473,106,2025-01-31,Converted,2025-02-18,Landing page
+L00769,C0533,103,2025-03-30,Lost,,Newsletter
+L00770,C0561,101,2025-01-02,Converted,2025-01-02,Callback request
+L00771,C0101,104,2025-03-29,Qualified,,Landing page
+L00772,C0291,102,2025-01-05,New,,Website form
+L00773,C0059,108,2025-03-26,Lost,,Landing page
+L00774,C0125,105,2025-01-16,New,,Landing page
+L00775,C0385,105,2025-03-24,Qualified,,Landing page
+L00776,C0114,105,2025-02-02,Contacted,,Website form
+L00777,C0465,108,2025-02-05,Converted,2025-02-15,Newsletter
+L00778,C0166,106,2025-02-05,Converted,2025-02-17,Callback request
+L00779,C0341,108,2025-02-03,Lost,,Newsletter
+L00780,C0183,103,2025-03-04,Lost,,Landing page
+L00781,C0403,102,2025-03-04,New,,Callback request
+L00782,C0224,105,2025-01-14,Lost,,Newsletter
+L00783,C0106,101,2025-01-10,Qualified,,Newsletter
+L00784,C0457,101,2025-03-05,New,,Website form
+L00785,C0039,105,2025-02-04,New,,Newsletter
+L00786,C0401,104,2025-03-07,Converted,2025-03-22,Callback request
+L00787,C0447,103,2025-01-09,Qualified,,Website form
+L00788,C0394,108,2025-03-03,New,,Newsletter
+L00789,C0342,105,2025-02-21,New,,Website form
+L00790,C0375,104,2025-02-13,New,,Callback request
+L00791,C0297,105,2025-01-23,Qualified,,Callback request
+L00792,C0196,102,2025-02-19,Lost,,Newsletter
+L00793,C0499,101,2025-03-22,Qualified,,Landing page
+L00794,C0144,101,2025-01-04,Converted,2025-01-22,Landing page
+L00795,C0501,103,2025-03-11,Converted,2025-03-26,Callback request
+L00796,C0017,101,2025-01-08,Contacted,,Website form
+L00797,C0416,101,2025-03-25,Converted,2025-04-08,Landing page
+L00798,C0594,102,2025-01-10,New,,Landing page
+L00799,C0501,105,2025-03-02,Lost,,Website form
+L00800,C0249,105,2025-01-17,New,,Website form
+L00801,C0315,107,2025-01-13,Qualified,,Landing page
+L00802,C0066,106,2025-01-14,New,,Landing page
+L00803,C0065,106,2025-02-24,Contacted,,Callback request
+L00804,C0333,101,2025-03-29,Qualified,,Landing page
+L00805,C0330,107,2025-01-28,Converted,2025-02-15,Landing page
+L00806,C0344,101,2025-02-05,New,,Callback request
+L00807,C0173,105,2025-03-12,New,,Landing page
+L00808,C0596,101,2025-01-13,Converted,2025-01-25,Landing page
+L00809,C0017,107,2025-01-11,New,,Landing page
+L00810,C0092,105,2025-03-17,Lost,,Callback request
+L00811,C0488,105,2025-01-27,New,,Newsletter
+L00812,C0536,103,2025-01-31,Lost,,Website form
+L00813,C0185,105,2025-03-20,Lost,,Newsletter
+L00814,C0357,103,2025-03-13,Contacted,,Website form
+L00815,C0543,108,2025-03-21,Contacted,,Landing page
+L00816,C0476,106,2025-03-26,Contacted,,Website form
+L00817,C0199,101,2025-01-20,Converted,2025-02-04,Callback request
+L00818,C0181,102,2025-01-06,New,,Newsletter
+L00819,C0292,102,2025-02-02,Contacted,,Callback request
+L00820,C0045,101,2025-01-07,Lost,,Landing page
+L00821,C0162,106,2025-03-04,Qualified,,Website form
+L00822,C0241,106,2025-03-17,Qualified,,Callback request
+L00823,C0204,106,2025-02-11,Contacted,,Website form
+L00824,C0334,102,2025-01-31,Converted,2025-02-06,Callback request
+L00825,C0226,101,2025-03-16,Qualified,,Callback request
+L00826,C0149,102,2025-03-20,Qualified,,Callback request
+L00827,C0383,102,2025-01-25,Converted,2025-02-02,Landing page
+L00828,C0344,101,2025-03-30,Qualified,,Newsletter
+L00829,C0140,101,2025-03-01,Qualified,,Landing page
+L00830,C0352,102,2025-02-07,Qualified,,Landing page
+L00831,C0592,108,2025-01-30,New,,Callback request
+L00832,C0222,104,2025-03-01,Contacted,,Callback request
+L00833,C0253,102,2025-02-25,Qualified,,Landing page
+L00834,C0588,107,2025-02-23,Lost,,Website form
+L00835,C0482,106,2025-03-06,New,,Callback request
+L00836,C0491,106,2025-03-31,Converted,2025-04-14,Callback request
+L00837,C0247,101,2025-01-02,Converted,2025-01-15,Landing page
+L00838,C0136,103,2025-01-31,Converted,2025-02-02,Website form
+L00839,C0492,105,2025-01-21,Converted,2025-02-08,Website form
+L00840,C0466,103,2025-01-18,Lost,,Callback request
+L00841,C0190,106,2025-02-17,Qualified,,Website form
+L00842,C0073,103,2025-03-30,Contacted,,Website form
+L00843,C0304,103,2025-02-04,Converted,2025-02-21,Landing page
+L00844,C0083,105,2025-02-12,Converted,2025-02-13,Newsletter
+L00845,C0053,101,2025-02-16,Qualified,,Website form
+L00846,C0375,103,2025-03-24,Qualified,,Website form
+L00847,C0575,105,2025-01-27,New,,Newsletter
+L00848,C0245,104,2025-03-25,Qualified,,Landing page
+L00849,C0231,103,2025-02-04,Qualified,,Callback request
+L00850,C0284,101,2025-02-17,Contacted,,Callback request
+L00851,C0514,104,2025-01-16,Qualified,,Newsletter
+L00852,C0463,105,2025-03-28,Lost,,Website form
+L00853,C0193,107,2025-02-28,New,,Callback request
+L00854,C0184,102,2025-01-10,New,,Newsletter
+L00855,C0115,105,2025-03-05,New,,Landing page
+L00856,C0534,108,2025-01-03,Contacted,,Landing page
+L00857,C0486,103,2025-02-26,Converted,2025-02-26,Newsletter
+L00858,C0194,101,2025-01-30,Converted,2025-02-15,Newsletter
+L00859,C0422,104,2025-03-25,Converted,2025-04-04,Callback request
+L00860,C0543,107,2025-02-26,Qualified,,Landing page
+L00861,C0314,102,2025-02-03,Contacted,,Newsletter
+L00862,C0296,106,2025-01-07,New,,Newsletter
+L00863,C0467,108,2025-03-21,Lost,,Newsletter
+L00864,C0187,108,2025-03-30,Lost,,Landing page
+L00865,C0166,102,2025-01-06,Lost,,Landing page
+L00866,C0452,102,2025-01-24,Contacted,,Website form
+L00867,C0325,108,2025-01-19,Contacted,,Landing page
+L00868,C0547,103,2025-01-04,Contacted,,Callback request
+L00869,C0149,108,2025-02-10,New,,Newsletter
+L00870,C0303,103,2025-02-07,Lost,,Landing page
+L00871,C0579,106,2025-02-26,Contacted,,Website form
+L00872,C0491,107,2025-01-18,Converted,2025-01-21,Newsletter
+L00873,C0026,103,2025-01-29,Qualified,,Website form
+L00874,C0335,101,2025-03-24,New,,Landing page
+L00875,C0285,102,2025-01-11,Qualified,,Callback request
+L00876,C0090,108,2025-02-20,New,,Newsletter
+L00877,C0524,108,2025-03-27,Contacted,,Landing page
+L00878,C0438,103,2025-02-17,New,,Newsletter
+L00879,C0360,103,2025-02-27,Lost,,Website form
+L00880,C0221,106,2025-02-26,Converted,2025-03-11,Callback request
+L00881,C0296,102,2025-02-24,Converted,2025-03-09,Landing page
+L00882,C0089,102,2025-02-08,Qualified,,Newsletter
+L00883,C0068,108,2025-03-17,Converted,2025-03-19,Website form
+L00884,C0420,105,2025-02-04,Contacted,,Callback request
+L00885,C0582,106,2025-01-18,New,,Callback request
+L00886,C0297,104,2025-01-06,Converted,2025-01-15,Newsletter
+L00887,C0506,104,2025-03-01,Contacted,,Website form
+L00888,C0158,102,2025-03-23,Converted,2025-04-07,Website form
+L00889,C0295,103,2025-03-04,Lost,,Landing page
+L00890,C0030,101,2025-02-05,Qualified,,Website form
+L00891,C0371,104,2025-03-14,Qualified,,Newsletter
+L00892,C0488,108,2025-01-16,Contacted,,Website form
+L00893,C0266,102,2025-01-08,New,,Callback request
+L00894,C0139,103,2025-01-07,Contacted,,Callback request
+L00895,C0365,101,2025-02-07,Qualified,,Website form
+L00896,C0527,102,2025-03-22,New,,Website form
+L00897,C0172,104,2025-02-10,Converted,2025-02-19,Newsletter
+L00898,C0372,101,2025-03-16,Contacted,,Landing page
+L00899,C0014,102,2025-02-06,Contacted,,Callback request
+L00900,C0422,103,2025-01-21,New,,Landing page
+L00901,C0516,102,2025-01-25,Converted,2025-02-11,Website form
+L00902,C0428,103,2025-01-10,New,,Landing page
+L00903,C0018,103,2025-02-09,Converted,2025-02-13,Callback request
+L00904,C0536,106,2025-02-13,New,,Newsletter
+L00905,C0030,106,2025-01-16,Contacted,,Landing page
+L00906,C0233,103,2025-01-27,New,,Website form
+L00907,C0436,105,2025-01-15,New,,Callback request
+L00908,C0442,101,2025-01-14,New,,Website form
+L00909,C0481,101,2025-02-02,New,,Newsletter
+L00910,C0011,106,2025-01-16,Lost,,Landing page
+L00911,C0205,102,2025-02-14,New,,Landing page
+L00912,C0285,108,2025-02-14,Contacted,,Landing page
+L00913,C0518,104,2025-01-13,Converted,2025-01-13,Landing page
+L00914,C0197,108,2025-01-22,Lost,,Website form
+L00915,C0102,108,2025-03-06,Lost,,Callback request
+L00916,C0376,105,2025-01-24,Qualified,,Website form
+L00917,C0186,107,2025-02-18,Contacted,,Landing page
+L00918,C0418,101,2025-02-10,New,,Website form
+L00919,C0533,102,2025-02-16,Converted,2025-03-05,Website form
+L00920,C0085,103,2025-01-15,Contacted,,Callback request
+L00921,C0320,105,2025-02-26,Contacted,,Callback request
+L00922,C0298,108,2025-02-24,New,,Website form
+L00923,C0488,108,2025-02-17,New,,Callback request
+L00924,C0108,103,2025-03-08,Converted,2025-03-10,Website form
+L00925,C0147,103,2025-03-30,Qualified,,Website form
+L00926,C0173,101,2025-01-26,Contacted,,Callback request
+L00927,C0126,102,2025-02-24,Converted,2025-03-04,Newsletter
+L00928,C0410,103,2025-03-27,Qualified,,Callback request
+L00929,C0497,104,2025-01-19,Converted,2025-01-22,Website form
+L00930,C0257,104,2025-01-30,Qualified,,Landing page
+L00931,C0031,101,2025-01-07,Converted,2025-01-22,Website form
+L00932,C0184,103,2025-03-28,Contacted,,Newsletter
+L00933,C0099,106,2025-03-26,Converted,2025-04-10,Callback request
+L00934,C0207,102,2025-03-05,Qualified,,Newsletter
+L00935,C0556,103,2025-03-11,Qualified,,Website form
+L00936,C0441,107,2025-01-16,Contacted,,Newsletter
+L00937,C0386,103,2025-01-05,New,,Newsletter
+L00938,C0169,104,2025-01-18,Contacted,,Callback request
+L00939,C0500,106,2025-03-14,Converted,2025-03-31,Callback request
+L00940,C0488,104,2025-01-21,Qualified,,Callback request
+L00941,C0270,104,2025-02-18,Qualified,,Newsletter
+L00942,C0292,103,2025-01-04,Qualified,,Landing page
+L00943,C0376,103,2025-03-16,New,,Newsletter
+L00944,C0390,101,2025-02-14,Lost,,Callback request
+L00945,C0360,101,2025-02-01,Contacted,,Newsletter
+L00946,C0087,107,2025-01-09,Lost,,Website form
+L00947,C0346,102,2025-03-10,Contacted,,Callback request
+L00948,C0433,104,2025-02-23,Contacted,,Callback request
+L00949,C0023,108,2025-02-18,Qualified,,Newsletter
+L00950,C0587,101,2025-03-04,New,,Landing page
+L00951,C0345,104,2025-03-27,Contacted,,Newsletter
+L00952,C0373,108,2025-01-26,Qualified,,Website form
+L00953,C0549,102,2025-02-03,New,,Callback request
+L00954,C0232,105,2025-01-12,Converted,2025-01-30,Website form
+L00955,C0345,102,2025-03-14,Converted,2025-03-29,Callback request
+L00956,C0215,103,2025-01-10,Converted,2025-01-19,Newsletter
+L00957,C0444,105,2025-02-10,Contacted,,Callback request
+L00958,C0258,105,2025-02-28,Converted,2025-03-17,Landing page
+L00959,C0020,105,2025-03-08,Lost,,Callback request
+L00960,C0219,105,2025-03-01,Contacted,,Callback request
+L00961,C0580,106,2025-01-08,Qualified,,Newsletter
+L00962,C0474,102,2025-01-20,Converted,2025-01-29,Callback request
+L00963,C0421,103,2025-01-09,Converted,2025-01-22,Newsletter
+L00964,C0294,105,2025-02-02,Converted,2025-02-09,Callback request
+L00965,C0245,101,2025-01-25,New,,Newsletter
+L00966,C0476,104,2025-02-25,Contacted,,Website form
+L00967,C0207,102,2025-01-18,New,,Newsletter
+L00968,C0564,102,2025-01-06,Lost,,Callback request
+L00969,C0021,101,2025-01-11,Contacted,,Newsletter
+L00970,C0066,107,2025-02-22,Lost,,Website form
+L00971,C0407,108,2025-01-18,Contacted,,Website form
+L00972,C0535,105,2025-03-16,Lost,,Newsletter
+L00973,C0509,107,2025-01-31,Qualified,,Newsletter
+L00974,C0338,107,2025-02-19,Converted,2025-02-26,Callback request
+L00975,C0224,102,2025-01-23,Contacted,,Newsletter
+L00976,C0451,103,2025-03-17,New,,Newsletter
+L00977,C0116,103,2025-02-24,Qualified,,Landing page
+L00978,C0285,107,2025-01-19,Contacted,,Newsletter
+L00979,C0316,101,2025-03-19,New,,Website form
+L00980,C0246,102,2025-02-19,Contacted,,Newsletter
+L00981,C0125,104,2025-01-31,Lost,,Callback request
+L00982,C0009,107,2025-02-20,Lost,,Newsletter
+L00983,C0309,101,2025-01-31,Contacted,,Landing page
+L00984,C0450,105,2025-03-24,Contacted,,Website form
+L00985,C0281,107,2025-03-04,Qualified,,Callback request
+L00986,C0341,105,2025-01-13,Converted,2025-01-21,Website form
+L00987,C0361,103,2025-03-12,Converted,2025-03-26,Website form
+L00988,C0054,105,2025-01-24,Converted,2025-01-28,Website form
+L00989,C0411,102,2025-02-09,Contacted,,Website form
+L00990,C0114,102,2025-03-08,Converted,2025-03-12,Callback request
+L00991,C0328,103,2025-01-18,Contacted,,Newsletter
+L00992,C0289,102,2025-02-23,Contacted,,Callback request
+L00993,C0387,108,2025-03-15,Contacted,,Website form
+L00994,C0572,105,2025-03-22,Contacted,,Website form
+L00995,C0474,102,2025-03-31,Lost,,Website form
+L00996,C0411,105,2025-03-18,Contacted,,Website form
+L00997,C0377,102,2025-03-14,New,,Callback request
+L00998,C0465,107,2025-03-05,New,,Landing page
+L00999,C0196,108,2025-02-04,Contacted,,Callback request
+L01000,C0392,102,2025-01-27,Qualified,,Newsletter
+L01001,C0194,103,2025-02-22,Converted,2025-02-22,Newsletter
+L01002,C0269,102,2025-02-27,Lost,,Newsletter
+L01003,C0597,105,2025-02-28,New,,Callback request
+L01004,C0137,107,2025-03-30,Contacted,,Landing page
+L01005,C0393,105,2025-03-18,Contacted,,Website form
+L01006,C0571,101,2025-02-12,Lost,,Callback request
+L01007,C0363,108,2025-03-27,Lost,,Website form
+L01008,C0006,102,2025-03-21,Contacted,,Callback request
+L01009,C0380,102,2025-03-13,New,,Landing page
+L01010,C0267,102,2025-03-05,Lost,,Callback request
+L01011,C0136,101,2025-03-09,Qualified,,Newsletter
+L01012,C0120,103,2025-01-17,Qualified,,Newsletter
+L01013,C0370,108,2025-02-06,Lost,,Newsletter
+L01014,C0271,104,2025-02-25,Lost,,Newsletter
+L01015,C0504,106,2025-01-20,Qualified,,Callback request
+L01016,C0055,102,2025-01-07,Contacted,,Website form
+L01017,C0482,102,2025-03-01,Qualified,,Callback request
+L01018,C0042,103,2025-03-13,Qualified,,Callback request
+L01019,C0116,107,2025-01-19,New,,Website form
+L01020,C0209,107,2025-01-24,Converted,2025-02-09,Newsletter
+L01021,C0577,107,2025-03-16,Contacted,,Website form
+L01022,C0539,106,2025-01-24,Contacted,,Website form
+L01023,C0253,106,2025-03-28,New,,Newsletter
+L01024,C0027,102,2025-03-29,New,,Newsletter
+L01025,C0109,107,2025-01-20,New,,Callback request
+L01026,C0492,103,2025-02-04,Qualified,,Website form
+L01027,C0338,108,2025-03-25,Qualified,,Callback request
+L01028,C0333,108,2025-03-14,New,,Website form
+L01029,C0290,103,2025-01-08,Converted,2025-01-25,Callback request
+L01030,C0095,103,2025-01-23,Contacted,,Callback request
+L01031,C0092,101,2025-01-27,New,,Callback request
+L01032,C0292,105,2025-03-25,New,,Newsletter
+L01033,C0503,106,2025-02-09,Lost,,Landing page
+L01034,C0368,105,2025-02-17,Qualified,,Callback request
+L01035,C0457,107,2025-03-02,Contacted,,Callback request
+L01036,C0093,106,2025-02-17,Qualified,,Callback request
+L01037,C0437,101,2025-03-07,Contacted,,Callback request
+L01038,C0230,105,2025-01-20,Lost,,Website form
+L01039,C0298,103,2025-01-11,Lost,,Callback request
+L01040,C0308,102,2025-01-17,Converted,2025-01-26,Landing page
+L01041,C0536,103,2025-03-14,New,,Website form
+L01042,C0047,104,2025-03-07,Contacted,,Website form
+L01043,C0476,105,2025-03-14,Converted,2025-03-25,Newsletter
+L01044,C0600,101,2025-03-06,New,,Callback request
+L01045,C0184,106,2025-02-20,New,,Callback request
+L01046,C0305,103,2025-02-28,Converted,2025-03-14,Newsletter
+L01047,C0350,108,2025-01-24,Contacted,,Website form
+L01048,C0266,107,2025-01-14,Qualified,,Website form
+L01049,C0006,103,2025-01-02,New,,Callback request
+L01050,C0472,105,2025-03-26,Lost,,Callback request
+L01051,C0311,105,2025-03-20,Contacted,,Callback request
+L01052,C0310,101,2025-01-18,New,,Website form
+L01053,C0017,105,2025-01-25,Lost,,Landing page
+L01054,C0493,105,2025-03-25,Contacted,,Landing page
+L01055,C0089,103,2025-03-01,New,,Callback request
+L01056,C0023,101,2025-01-20,Converted,2025-02-03,Callback request
+L01057,C0483,101,2025-02-27,Qualified,,Landing page
+L01058,C0302,104,2025-02-20,New,,Website form
+L01059,C0106,105,2025-02-25,Lost,,Callback request
+L01060,C0593,104,2025-03-12,Lost,,Website form
+L01061,C0500,103,2025-03-07,Qualified,,Callback request
+L01062,C0238,105,2025-03-09,New,,Newsletter
+L01063,C0567,101,2025-03-24,Contacted,,Callback request
+L01064,C0120,104,2025-03-24,Contacted,,Callback request
+L01065,C0022,102,2025-01-25,Qualified,,Callback request
+L01066,C0238,104,2025-03-17,Lost,,Newsletter
+L01067,C0480,102,2025-02-07,Converted,2025-02-19,Callback request
+L01068,C0369,106,2025-01-21,Qualified,,Newsletter
+L01069,C0089,105,2025-01-17,New,,Landing page
+L01070,C0504,101,2025-02-23,Lost,,Callback request
+L01071,C0311,102,2025-03-13,New,,Website form
+L01072,C0368,107,2025-02-15,Converted,2025-02-20,Website form
+L01073,C0066,103,2025-01-15,Qualified,,Website form
+L01074,C0576,102,2025-02-03,Lost,,Newsletter
+L01075,C0048,106,2025-03-13,Contacted,,Landing page
+L01076,C0528,105,2025-01-14,Converted,2025-01-28,Callback request
+L01077,C0114,108,2025-03-20,Qualified,,Website form
+L01078,C0576,101,2025-01-14,New,,Website form
+L01079,C0211,107,2025-01-21,Converted,2025-02-04,Callback request
+L01080,C0102,102,2025-02-16,Contacted,,Landing page
+L01081,C0126,107,2025-02-26,Lost,,Website form
+L01082,C0252,107,2025-03-02,Contacted,,Landing page
+L01083,C0088,102,2025-02-23,Contacted,,Landing page
+L01084,C0156,106,2025-03-09,Contacted,,Landing page
+L01085,C0142,106,2025-02-22,Lost,,Callback request
+L01086,C0529,106,2025-02-16,Lost,,Callback request
+L01087,C0150,106,2025-03-08,Lost,,Website form
+L01088,C0347,103,2025-01-22,Qualified,,Callback request
+L01089,C0038,105,2025-03-24,New,,Website form
+L01090,C0533,108,2025-02-23,Contacted,,Newsletter
+L01091,C0322,107,2025-01-02,Converted,2025-01-18,Landing page
+L01092,C0414,103,2025-01-27,Lost,,Callback request
+L01093,C0354,107,2025-03-25,Contacted,,Landing page
+L01094,C0309,101,2025-03-10,Contacted,,Landing page
+L01095,C0533,108,2025-02-06,Contacted,,Newsletter
+L01096,C0534,103,2025-03-23,New,,Website form
+L01097,C0553,104,2025-01-31,Converted,2025-02-09,Callback request
+L01098,C0518,101,2025-01-08,Converted,2025-01-16,Newsletter
+L01099,C0127,101,2025-03-25,Lost,,Callback request
+L01100,C0306,104,2025-01-01,Qualified,,Landing page
+L01101,C0596,104,2025-03-22,Converted,2025-03-29,Newsletter
+L01102,C0307,102,2025-03-15,Converted,2025-03-27,Landing page
+L01103,C0108,103,2025-03-16,New,,Newsletter
+L01104,C0466,101,2025-02-24,Converted,2025-02-26,Website form
+L01105,C0064,103,2025-01-17,Qualified,,Callback request
+L01106,C0080,103,2025-03-09,Contacted,,Callback request
+L01107,C0271,104,2025-03-23,Contacted,,Callback request
+L01108,C0502,106,2025-02-23,Converted,2025-02-27,Landing page
+L01109,C0497,105,2025-01-17,Lost,,Website form
+L01110,C0218,103,2025-01-05,Converted,2025-01-22,Newsletter
+L01111,C0122,105,2025-02-22,New,,Newsletter
+L01112,C0586,102,2025-03-08,New,,Newsletter
+L01113,C0313,108,2025-02-08,Contacted,,Website form
+L01114,C0147,102,2025-03-17,Contacted,,Newsletter
+L01115,C0291,102,2025-03-04,New,,Newsletter
+L01116,C0070,107,2025-02-23,Qualified,,Newsletter
+L01117,C0580,103,2025-02-13,Converted,2025-02-28,Landing page
+L01118,C0142,104,2025-02-28,Converted,2025-03-14,Landing page
+L01119,C0334,101,2025-03-21,Converted,2025-04-03,Callback request
+L01120,C0239,107,2025-02-13,Qualified,,Callback request
+L01121,C0285,105,2025-01-22,Converted,2025-02-09,Newsletter
+L01122,C0575,105,2025-03-24,Qualified,,Landing page
+L01123,C0555,104,2025-01-07,Lost,,Landing page
+L01124,C0488,104,2025-01-03,New,,Landing page
+L01125,C0020,102,2025-01-27,Contacted,,Callback request
+L01126,C0087,106,2025-03-19,Contacted,,Website form
+L01127,C0504,107,2025-01-03,Contacted,,Landing page
+L01128,C0425,101,2025-03-09,Contacted,,Newsletter
+L01129,C0094,101,2025-01-13,Qualified,,Newsletter
+L01130,C0148,102,2025-01-12,New,,Callback request
+L01131,C0174,101,2025-02-11,New,,Website form
+L01132,C0306,103,2025-02-10,New,,Newsletter
+L01133,C0265,103,2025-01-16,New,,Landing page
+L01134,C0243,104,2025-03-06,Contacted,,Website form
+L01135,C0276,101,2025-03-01,Qualified,,Website form
+L01136,C0496,101,2025-03-23,Contacted,,Website form
+L01137,C0276,104,2025-03-17,Converted,2025-03-24,Landing page
+L01138,C0312,104,2025-02-27,New,,Landing page
+L01139,C0146,103,2025-01-22,Converted,2025-02-08,Callback request
+L01140,C0569,103,2025-01-01,Converted,2025-01-10,Landing page
+L01141,C0001,101,2025-03-03,Contacted,,Newsletter
+L01142,C0390,108,2025-03-22,Contacted,,Newsletter
+L01143,C0047,102,2025-03-10,Qualified,,Newsletter
+L01144,C0092,103,2025-01-16,Converted,2025-02-02,Newsletter
+L01145,C0443,102,2025-03-06,Lost,,Newsletter
+L01146,C0351,105,2025-02-27,Contacted,,Newsletter
+L01147,C0350,102,2025-03-18,Contacted,,Landing page
+L01148,C0003,105,2025-01-01,Lost,,Landing page
+L01149,C0424,104,2025-03-31,Converted,2025-04-12,Website form
+L01150,C0080,104,2025-03-27,Qualified,,Website form
+L01151,C0362,108,2025-02-18,Converted,2025-03-01,Callback request
+L01152,C0182,107,2025-03-31,Lost,,Website form
+L01153,C0474,103,2025-01-25,Qualified,,Landing page
+L01154,C0021,106,2025-03-29,Lost,,Newsletter
+L01155,C0197,101,2025-03-20,Qualified,,Landing page
+L01156,C0240,108,2025-02-16,New,,Callback request
+L01157,C0215,101,2025-03-23,Contacted,,Newsletter
+L01158,C0583,104,2025-01-22,Qualified,,Landing page
+L01159,C0067,104,2025-01-09,New,,Landing page
+L01160,C0536,106,2025-02-05,New,,Website form
+L01161,C0546,105,2025-03-29,Qualified,,Callback request
+L01162,C0003,108,2025-03-24,Converted,2025-03-25,Newsletter
+L01163,C0443,107,2025-02-22,Contacted,,Callback request
+L01164,C0508,103,2025-01-06,Lost,,Landing page
+L01165,C0049,102,2025-02-23,Qualified,,Newsletter
+L01166,C0006,103,2025-02-12,New,,Website form
+L01167,C0232,108,2025-02-24,Lost,,Landing page
+L01168,C0202,102,2025-02-09,New,,Website form
+L01169,C0029,103,2025-01-04,Qualified,,Newsletter
+L01170,C0257,102,2025-03-02,Contacted,,Newsletter
+L01171,C0056,107,2025-03-08,Converted,2025-03-10,Callback request
+L01172,C0098,105,2025-03-16,New,,Website form
+L01173,C0035,103,2025-03-30,New,,Landing page
+L01174,C0064,107,2025-02-26,New,,Callback request
+L01175,C0068,101,2025-01-08,Qualified,,Newsletter
+L01176,C0391,103,2025-03-21,Converted,2025-03-28,Website form
+L01177,C0465,103,2025-02-24,Lost,,Website form
+L01178,C0348,105,2025-03-28,Converted,2025-04-11,Newsletter
+L01179,C0198,101,2025-01-02,Qualified,,Website form
+L01180,C0199,107,2025-01-17,Converted,2025-01-25,Newsletter
+L01181,C0432,104,2025-03-21,Qualified,,Landing page
+L01182,C0141,106,2025-01-08,New,,Callback request
+L01183,C0526,108,2025-02-15,Contacted,,Landing page
+L01184,C0151,103,2025-03-19,Contacted,,Newsletter
+L01185,C0009,104,2025-03-26,Converted,2025-03-27,Landing page
+L01186,C0520,106,2025-03-13,Lost,,Callback request
+L01187,C0353,102,2025-01-26,Converted,2025-02-01,Website form
+L01188,C0350,102,2025-03-02,Converted,2025-03-16,Newsletter
+L01189,C0593,104,2025-02-12,Qualified,,Callback request
+L01190,C0337,102,2025-02-28,Lost,,Website form
+L01191,C0508,102,2025-01-01,Converted,2025-01-08,Callback request
+L01192,C0219,102,2025-02-12,Converted,2025-02-24,Landing page
+L01193,C0410,102,2025-01-01,Contacted,,Website form
+L01194,C0367,101,2025-01-15,New,,Callback request
+L01195,C0200,105,2025-02-16,New,,Website form
+L01196,C0204,102,2025-01-23,Contacted,,Newsletter
+L01197,C0179,103,2025-03-12,Contacted,,Landing page
+L01198,C0023,102,2025-02-03,Lost,,Website form
+L01199,C0141,103,2025-01-15,Contacted,,Landing page
+L01200,C0313,103,2025-02-17,Converted,2025-02-22,Callback request
